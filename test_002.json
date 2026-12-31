@@ -1,0 +1,22 @@
+{
+    "request": "「今」もしくは「一ヶ月以内」レベルですぐに応募できる、しやすいフォトコンテスト、展覧会を探してください。私はKozakura、鈴木という二つの名義を持っていて、それぞれ応募できるものが異なるかと思いますので、それぞれを調べてください。また、与えられたフォーマットに柔軟に対応し、ここに書いていない要望も読んで出力してください。出力は多く、深く、です。コスト、時間は問いません。",
+    "person": {
+        "kozakura": {
+            "age": "private",
+            "live": "japan-aichi",
+            "position": "nothing",
+            "item": [{ "x": ["main", "sub"] }, "Instagram"]
+        },
+        "suzuki": {
+            "Birthday": "2011-01-04",
+            "age": "15",
+            "live": "japan-aichi-kasugai",
+            "position": [
+                "industrial-high-school-student",
+                "supermarket-part-time-Worker",
+                "high-school-photography-club-member"
+            ],
+            "item": "real-name"
+        }
+    }
+}

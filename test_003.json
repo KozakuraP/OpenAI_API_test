@@ -1,0 +1,341 @@
+{
+    "cases": [
+        {
+            "title": "写真甲子園（全国高等学校写真選手権大会）",
+            "person": [
+                "suzuki"
+            ],
+            "classification": [
+                "foto-contest"
+            ],
+            "means": [],
+            "organizer": "「写真の町」東川町ほか",
+            "period(yyyy-mm-dd)": {
+                "start": null,
+                "end": null
+            },
+            "information": "sufficient",
+            "remarks": "優先度：高。高校写真部の活動を生かせる学校・チーム単位の大会です。鈴木名義は高校生・写真部員という情報からの暫定判断で、学校の参加条件や作品条件の確認が必要です。顧問に校内選考、チーム編成、遠征費を相談してください。Kozakuraの展示名使用は未確認。なお、この回答ではウェブを直接検索できず、全候補の現在の募集状況、締切、URLの有効性を確認できていません。periodのnullは日程不明、personの空配列は名義ごとの応募可否が未確認を意味します。informationは「不足があればsufficient」というご指定に従っています。",
+            "web-site": "https://syakou.jp/"
+        },
+        {
+            "title": "全国高等学校総合文化祭・写真部門",
+            "person": [
+                "suzuki"
+            ],
+            "classification": [
+                "foto-contest",
+                "exhibition"
+            ],
+            "means": [],
+            "organizer": "全国高等学校文化連盟、開催地の実行委員会など",
+            "period(yyyy-mm-dd)": {
+                "start": null,
+                "end": null
+            },
+            "information": "sufficient",
+            "remarks": "優先度：高。高校生である鈴木名義の暫定候補です。全国大会に直接個人応募できるとは限らず、愛知県内の選考や学校を通じた手続きが必要な場合があります。写真部顧問に県大会の日程、校内締切、作品規定、氏名の公開方法を確認してください。開催年度と募集状況は未確認です。",
+            "web-site": "https://www.zen-koubunren.com/"
+        },
+        {
+            "title": "Sony World Photography Awards：Youth部門",
+            "person": [
+                "suzuki"
+            ],
+            "classification": [
+                "foto-contest"
+            ],
+            "means": [
+                "form"
+            ],
+            "organizer": "World Photography Organisation",
+            "period(yyyy-mm-dd)": {
+                "start": null,
+                "end": null
+            },
+            "information": "sufficient",
+            "remarks": "優先度：高。若年層向け部門で、鈴木さんの生年月日から見た暫定候補です。対象年齢は募集回の基準日で確認してください。Kozakuraも本人が年齢条件を満たし、公開名に使用できる場合に限り候補になります。日本からの応募、保護者同意、応募料、現在の募集状況は未確認です。formは過去のオンライン応募を踏まえた候補です。",
+            "web-site": "https://www.worldphoto.org/sony-world-photography-awards/youth"
+        },
+        {
+            "title": "Wikimedia Commons：Photo Challenge",
+            "person": [],
+            "classification": [
+                "foto-contest"
+            ],
+            "means": [
+                "others"
+            ],
+            "organizer": "Wikimedia Commonsのコミュニティ",
+            "period(yyyy-mm-dd)": {
+                "start": null,
+                "end": null
+            },
+            "information": "sufficient",
+            "remarks": "優先度：高。テーマに沿った写真を投稿する定期チャレンジで、SNSのフォロワー数に頼らず参加先を探したい場合の候補です。通常の応募フォームではなく、Commonsへのアップロードとページ編集を伴います。ユーザー名での活動は可能ですが、各名義での参加資格や未成年者の条件は未確認。写真を自由ライセンスで公開するため、第三者の再利用を許諾する条件を必ず読んでください。現在のテーマと募集期間も未確認です。",
+            "web-site": "https://commons.wikimedia.org/wiki/Commons:Photo_challenge"
+        },
+        {
+            "title": "“PHOTO IS” 想いをつなぐ。あなたが主役の写真展",
+            "person": [],
+            "classification": [
+                "exhibition"
+            ],
+            "means": [],
+            "organizer": "富士フイルム",
+            "period(yyyy-mm-dd)": {
+                "start": null,
+                "end": null
+            },
+            "information": "sufficient",
+            "remarks": "優先度：高。受賞よりも写真を人に見てもらうことを重視する場合の候補です。愛知県内の会場、作品の掲出方法、参加費、選考の有無を開催回ごとに確認してください。Kozakuraを展示名として使えるか、鈴木名義の未成年者に同意が必要かは未確認です。",
+            "web-site": "https://photo-is.jp/"
+        },
+        {
+            "title": "ニッコールフォトコンテスト",
+            "person": [],
+            "classification": [
+                "foto-contest"
+            ],
+            "means": [],
+            "organizer": "株式会社ニコンイメージングジャパン",
+            "period(yyyy-mm-dd)": {
+                "start": null,
+                "end": null
+            },
+            "information": "sufficient",
+            "remarks": "幅広い作品の応募先として候補です。最新回の部門、年齢・使用機材の条件、応募料、作品の発表歴、未成年者の同意を確認してください。応募時の本人情報と受賞時の公開名を分けられるか不明のため、両名義とも応募可否は保留です。現在募集中かも未確認です。",
+            "web-site": "https://www.nikon-image.com/activity/photocon/"
+        },
+        {
+            "title": "キヤノンフォトコンテスト",
+            "person": [],
+            "classification": [
+                "foto-contest"
+            ],
+            "means": [],
+            "organizer": "キヤノンマーケティングジャパン株式会社",
+            "period(yyyy-mm-dd)": {
+                "start": null,
+                "end": null
+            },
+            "information": "sufficient",
+            "remarks": "一般公募の候補です。部門によって求められる作品や応募方法が異なる可能性があります。最新要項で年齢、費用、機材、未発表作品の定義を確認してください。Kozakuraの公開名使用と鈴木名義での未成年者の応募条件は未確認です。",
+            "web-site": "https://cweb.canon.jp/photocontest/"
+        },
+        {
+            "title": "Sony World Photography Awards：Open部門",
+            "person": [],
+            "classification": [
+                "foto-contest"
+            ],
+            "means": [
+                "form"
+            ],
+            "organizer": "World Photography Organisation",
+            "period(yyyy-mm-dd)": {
+                "start": null,
+                "end": null
+            },
+            "information": "sufficient",
+            "remarks": "一般向け国際コンテストの候補です。Youth部門との重複応募、年齢条件、英語での応募、日本からの参加、無料応募枠の有無を募集回ごとに確認してください。両名義の使用可否と現在の募集状況は未確認です。formは過去のオンライン応募を踏まえた候補です。",
+            "web-site": "https://www.worldphoto.org/sony-world-photography-awards/open"
+        },
+        {
+            "title": "Wildlife Photographer of the Year",
+            "person": [],
+            "classification": [
+                "foto-contest"
+            ],
+            "means": [],
+            "organizer": "Natural History Museum, London",
+            "period(yyyy-mm-dd)": {
+                "start": null,
+                "end": null
+            },
+            "information": "sufficient",
+            "remarks": "野生動物や自然を撮る場合の国際公募候補です。若年層向けの区分があるため、鈴木名義では募集回の年齢基準と保護者同意を確認してください。撮影対象の扱い、加工、撮影状況に関する規定も重要です。Kozakuraの公開名、応募料、日本からの応募、現在の募集状況は未確認です。",
+            "web-site": "https://www.nhm.ac.uk/wpy"
+        },
+        {
+            "title": "Bird Photographer of the Year",
+            "person": [],
+            "classification": [
+                "foto-contest"
+            ],
+            "means": [],
+            "organizer": "Bird Photographer of the Year",
+            "period(yyyy-mm-dd)": {
+                "start": null,
+                "end": null
+            },
+            "information": "sufficient",
+            "remarks": "鳥の写真を継続的に撮る場合の候補です。若年層向けの区分、年齢の基準日、参加費、保護者同意、日本からの応募、撮影時の動物福祉に関する条件を確認してください。両名義の可否と現在の募集状況は未確認です。",
+            "web-site": "https://www.birdpoty.com/"
+        },
+        {
+            "title": "International Garden Photographer of the Year",
+            "person": [],
+            "classification": [
+                "foto-contest"
+            ],
+            "means": [],
+            "organizer": "International Garden Photographer of the Year",
+            "period(yyyy-mm-dd)": {
+                "start": null,
+                "end": null
+            },
+            "information": "sufficient",
+            "remarks": "庭園・植物・花などの写真を撮る場合の候補です。若年層向け区分を含め、対象年齢、参加費、日本からの応募、保護者同意と公開名の条件を確認してください。部門ごとの締切や現在の募集状況は未確認です。",
+            "web-site": "https://igpoty.com/"
+        },
+        {
+            "title": "International Photography Awards",
+            "person": [],
+            "classification": [
+                "foto-contest"
+            ],
+            "means": [],
+            "organizer": "International Photography Awards",
+            "period(yyyy-mm-dd)": {
+                "start": null,
+                "end": null
+            },
+            "information": "sufficient",
+            "remarks": "複数ジャンルを対象とする国際公募の候補です。作品のカテゴリー選びができますが、応募料がかかる場合があるため、支払い前に金額を確認してください。未成年者の参加、日本からの応募、作品の使用許諾、両名義の可否と募集状況は未確認です。",
+            "web-site": "https://www.photoawards.com/"
+        },
+        {
+            "title": "JPS展",
+            "person": [],
+            "classification": [
+                "foto-contest",
+                "exhibition"
+            ],
+            "means": [],
+            "organizer": "公益社団法人日本写真家協会",
+            "period(yyyy-mm-dd)": {
+                "start": null,
+                "end": null
+            },
+            "information": "sufficient",
+            "remarks": "写真の公募展を目指す場合の候補です。募集回によって部門、応募料、提出形式、入選後の展示に関する負担が異なる可能性があります。若年層向け区分の有無、未成年者の同意、公開名としてKozakuraを使えるか、現在の募集状況は未確認です。",
+            "web-site": "https://www.jps.gr.jp/jps-ten/"
+        },
+        {
+            "title": "二科会写真部公募展",
+            "person": [],
+            "classification": [
+                "foto-contest",
+                "exhibition"
+            ],
+            "means": [],
+            "organizer": "二科会写真部",
+            "period(yyyy-mm-dd)": {
+                "start": null,
+                "end": null
+            },
+            "information": "sufficient",
+            "remarks": "コンテストと展示の両方に関心がある場合の候補です。出品資格、年齢条件、出品料、プリントや搬入にかかる費用、作品の展示名を確認してください。準備負担はオンライン投稿型より大きくなる可能性があります。両名義の可否と現在の募集状況は未確認です。",
+            "web-site": "https://www.nika-shashin.or.jp/"
+        },
+        {
+            "title": "APAアワード",
+            "person": [],
+            "classification": [
+                "foto-contest",
+                "exhibition"
+            ],
+            "means": [],
+            "organizer": "公益社団法人日本広告写真家協会",
+            "period(yyyy-mm-dd)": {
+                "start": null,
+                "end": null
+            },
+            "information": "sufficient",
+            "remarks": "広告写真・写真表現に関心がある場合の候補です。部門ごとに対象作品や応募資格が異なるため、高校生が応募できる区分、テーマ、応募料、未成年者の同意を確認してください。Kozakuraの公開名使用と現在の募集状況も未確認です。",
+            "web-site": "https://apa-award.com/"
+        },
+        {
+            "title": "ニコンのギャラリー・写真展",
+            "person": [],
+            "classification": [
+                "exhibition"
+            ],
+            "means": [],
+            "organizer": "株式会社ニコンイメージングジャパン",
+            "period(yyyy-mm-dd)": {
+                "start": null,
+                "end": null
+            },
+            "information": "sufficient",
+            "remarks": "まとまった作品で個展を企画したい場合の候補です。ギャラリー情報の掲載が常時公募を意味するわけではありません。公募の有無、企画審査、展示費用、未成年者の契約、作家名の扱いを確認してください。単写真の投稿より企画・準備の負担は大きめです。",
+            "web-site": "https://www.nikon-image.com/activity/exhibition/"
+        },
+        {
+            "title": "キヤノンギャラリー",
+            "person": [],
+            "classification": [
+                "exhibition"
+            ],
+            "means": [],
+            "organizer": "キヤノンマーケティングジャパン株式会社",
+            "period(yyyy-mm-dd)": {
+                "start": null,
+                "end": null
+            },
+            "information": "sufficient",
+            "remarks": "組写真や展示企画を用意できる場合の候補です。現在の公募受付、選考、会場、プリント・輸送などの費用負担、未成年者の応募条件、Kozakuraを作家名にできるかは未確認です。",
+            "web-site": "https://cweb.canon.jp/gallery/"
+        },
+        {
+            "title": "DESIGN FESTA",
+            "person": [],
+            "classification": [
+                "exhibition",
+                "others"
+            ],
+            "means": [],
+            "organizer": "デザインフェスタ有限会社",
+            "period(yyyy-mm-dd)": {
+                "start": null,
+                "end": null
+            },
+            "information": "sufficient",
+            "remarks": "写真作品を自分で展示・販売する場としての候補で、フォトコンテストではありません。東京での出展を想定するため、出展料に加え、愛知からの交通費、搬入・設営費も見積もってください。出展者の年齢条件、保護者の手続き、作家名、抽選・募集状況は未確認です。",
+            "web-site": "https://designfesta.com/"
+        },
+        {
+            "title": "KG+",
+            "person": [],
+            "classification": [
+                "exhibition"
+            ],
+            "means": [],
+            "organizer": "KG+",
+            "period(yyyy-mm-dd)": {
+                "start": null,
+                "end": null
+            },
+            "information": "sufficient",
+            "remarks": "京都で写真展の企画・出展を考える場合の候補です。展示場所の確保、登録料や会場費、制作・交通費など、実際に必要な負担を確認してください。募集要項、未成年者の契約、Kozakura名義の使用可否と現在の募集状況は未確認です。",
+            "web-site": "https://kgplus.kyotographie.jp/"
+        },
+        {
+            "title": "東京カメラ部のフォトコンテスト情報",
+            "person": [],
+            "classification": [
+                "others"
+            ],
+            "means": [],
+            "organizer": "東京カメラ部",
+            "period(yyyy-mm-dd)": {
+                "start": null,
+                "end": null
+            },
+            "information": "sufficient",
+            "remarks": "個別の一大会ではなく、SNS応募型などの案件を探すための入口です。XやInstagramを使えるKozakuraに関連する候補を探せますが、アカウントを持っているだけでは応募資格があるとは判断できません。案件ごとに公開アカウントの要否、応募期間、年齢、指定ハッシュタグ、作品の利用条件を確認してください。",
+            "web-site": "https://tokyocameraclub.com/contest/"
+        }
+    ]
+}
